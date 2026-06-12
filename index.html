@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- main wrapper starts here -->
+    <main>
+      <!-- navbar starts from here -->
+      <nav>
+        <div class="left">TASK MANAGEMENT SYSTEM</div>
+        <div class="right-btn"><button id="toggle-model">Add New Task</button></div>
+      </nav>
+      <!-- task wrapper section starts from here -->
+      <section class="board">
+        <!-- first text column -->
+        <div id="todo" class="text-column">
+          <div class="heading">
+            <div class="left">To Do</div>
+            <div class="right">Count</div>
+          </div>
+          <!-- <div draggable="true" class="task">
+            <h2>Task 1</h2>
+            <p>Description for Task 1</p>
+            <button id="delete">Delete</button>
+          </div> -->
+        </div>
+
+        <!-- second text column -->
+        <div id="progress" class="text-column">
+          <div class="heading">
+            <div class="left">In Progress</div>
+            <div class="right">Count</div>
+          </div>
+          <!-- <div draggable="true" class="task">
+            <h2>Task 1</h2>
+            <p>Description for Task 1</p>
+            <button>Delete</button>
+          </div> -->
+        </div>
+
+        <!-- third text column -->
+        <div id="done" class="text-column">
+          <div class="heading">
+            <div class="left">Done</div>
+            <div class="right">Count</div>
+          </div>
+          <!-- <div draggable="true" class="task">
+            <h2>Task 1</h2>
+            <p>Description for Task 1</p>
+            <button>Delete</button>
+          </div> -->
+        </div>
+      </section>
+    </main>
+
+    <div class="model add-new-task">
+      <div class="bg"></div>
+      <div class="center">
+        <input type="text" id="taskInput" placeholder="Task title" />
+        <textarea id="taskDesc" placeholder="Task description"></textarea>
+        <button id="add-new-task" class="add-task-btn">Add Task</button>
+      </div>
+    </div>
+
+    <!-- add script file -->
+    <script src="script.js"></script>
+  </body>
+</html>
